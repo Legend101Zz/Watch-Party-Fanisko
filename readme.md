@@ -343,3 +343,9 @@ For more information, visit the [XROS Fellowship website](https://xrosfellowship
 ### License
 
 This project is open-source and is licensed under the [MIT License](LICENSE).
+
+## Development log
+
+### 2023-07-22
+- Correct the error message so the narrow case stops going through the wide path.
+- Split the date formatting so the old behaviour stays reachable behind the same flag.
