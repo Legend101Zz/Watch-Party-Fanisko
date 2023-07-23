@@ -349,3 +349,8 @@ This project is open-source and is licensed under the [MIT License](LICENSE).
 ### 2023-07-22
 - Correct the error message so the narrow case stops going through the wide path.
 - Split the date formatting so the old behaviour stays reachable behind the same flag.
+
+### 2023-07-23
+- Fix the dependency version so the reported count matches the count actually performed.
+- Instrument the request handler so the ordering holds across runs.
+- Instrument the build step so the message is written once and read by everyone.
