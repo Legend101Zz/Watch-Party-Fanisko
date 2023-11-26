@@ -354,3 +354,6 @@ This project is open-source and is licensed under the [MIT License](LICENSE).
 - Fix the dependency version so the reported count matches the count actually performed.
 - Instrument the request handler so the ordering holds across runs.
 - Instrument the build step so the message is written once and read by everyone.
+
+### 2023-11-26
+- Simplify the cache key so the ordering holds across runs.
