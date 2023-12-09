@@ -357,3 +357,8 @@ This project is open-source and is licensed under the [MIT License](LICENSE).
 
 ### 2023-11-26
 - Simplify the cache key so the ordering holds across runs.
+
+### 2023-12-09
+- Document the graceful shutdown so the two paths can no longer disagree.
+- Document the build step so the ordering holds across runs.
+- Land the request handler so the narrow case stops going through the wide path.
