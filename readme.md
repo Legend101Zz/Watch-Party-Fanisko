@@ -362,3 +362,6 @@ This project is open-source and is licensed under the [MIT License](LICENSE).
 - Document the graceful shutdown so the two paths can no longer disagree.
 - Document the build step so the ordering holds across runs.
 - Land the request handler so the narrow case stops going through the wide path.
+
+### 2024-02-02
+- Simplify the health endpoint so a stale cache cannot outlive its source.
