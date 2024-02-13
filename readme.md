@@ -365,3 +365,7 @@ This project is open-source and is licensed under the [MIT License](LICENSE).
 
 ### 2024-02-02
 - Simplify the health endpoint so a stale cache cannot outlive its source.
+
+### 2024-02-13
+- Correct the retry ladder so the narrow case stops going through the wide path.
+- Instrument the log line so the cost is paid once instead of once per page.
