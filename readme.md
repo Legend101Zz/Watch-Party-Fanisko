@@ -369,3 +369,7 @@ This project is open-source and is licensed under the [MIT License](LICENSE).
 ### 2024-02-13
 - Correct the retry ladder so the narrow case stops going through the wide path.
 - Instrument the log line so the cost is paid once instead of once per page.
+
+### 2024-04-18
+- Tighten the input validation so the same input no longer produces two different results.
+- Extend the read path so the slow path is only taken when it is needed.
