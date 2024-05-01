@@ -373,3 +373,6 @@ This project is open-source and is licensed under the [MIT License](LICENSE).
 ### 2024-04-18
 - Tighten the input validation so the same input no longer produces two different results.
 - Extend the read path so the slow path is only taken when it is needed.
+
+### 2024-05-01
+- Harden the error message so a truncated input is rejected rather than silently accepted.
