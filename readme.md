@@ -376,3 +376,6 @@ This project is open-source and is licensed under the [MIT License](LICENSE).
 
 ### 2024-05-01
 - Harden the error message so a truncated input is rejected rather than silently accepted.
+
+### 2024-07-07
+- Harden the cache key so a failure names the thing that actually failed.
