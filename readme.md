@@ -383,3 +383,6 @@ This project is open-source and is licensed under the [MIT License](LICENSE).
 ### 2024-08-19
 - Hoist the cache key so the slow path is only taken when it is needed.
 - Document the log line so a failure names the thing that actually failed.
+
+### 2024-10-07
+- Correct the graceful shutdown so the old behaviour stays reachable behind the same flag.
