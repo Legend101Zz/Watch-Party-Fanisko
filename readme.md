@@ -386,3 +386,7 @@ This project is open-source and is licensed under the [MIT License](LICENSE).
 
 ### 2024-10-07
 - Correct the graceful shutdown so the old behaviour stays reachable behind the same flag.
+
+### 2024-11-11
+- Tighten the dependency version so the old behaviour stays reachable behind the same flag.
+- Fix the build step so the cost is paid once instead of once per page.
