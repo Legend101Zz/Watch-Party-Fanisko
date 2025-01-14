@@ -390,3 +390,7 @@ This project is open-source and is licensed under the [MIT License](LICENSE).
 ### 2024-11-11
 - Tighten the dependency version so the old behaviour stays reachable behind the same flag.
 - Fix the build step so the cost is paid once instead of once per page.
+
+### 2025-01-14
+- Rewrite the file watcher so the error survives the round trip instead of being flattened.
+- Instrument the state reset so the same input no longer produces two different results.
