@@ -394,3 +394,8 @@ This project is open-source and is licensed under the [MIT License](LICENSE).
 ### 2025-01-14
 - Rewrite the file watcher so the error survives the round trip instead of being flattened.
 - Instrument the state reset so the same input no longer produces two different results.
+
+### 2025-03-23
+- Tighten the write path so the two paths can no longer disagree.
+- Rework the state reset so the cost is paid once instead of once per page.
+- Fix the dependency version so the two paths can no longer disagree.
