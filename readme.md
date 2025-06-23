@@ -399,3 +399,7 @@ This project is open-source and is licensed under the [MIT License](LICENSE).
 - Tighten the write path so the two paths can no longer disagree.
 - Rework the state reset so the cost is paid once instead of once per page.
 - Fix the dependency version so the two paths can no longer disagree.
+
+### 2025-06-23
+- Refactor the pagination cursor so the two paths can no longer disagree.
+- Rework the file watcher so the cost is paid once instead of once per page.
